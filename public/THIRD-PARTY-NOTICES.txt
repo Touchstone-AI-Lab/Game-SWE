@@ -37,5 +37,8 @@ Images in art/ are cropped from the GameSWE paper's figures: the Stardew Valley 
 before/after screens from the teaser figure, and the Minecraft BlockTrail scenes from the task
 examples figure (backgrounds removed).
 
+The arXiv mark in the header is from Simple Icons (CC0 1.0); arXiv is a trademark of Cornell
+University.
+
 Fonts: Geist and Geist Mono (Vercel), via @fontsource-variable, under the SIL Open Font
 License 1.1.
