@@ -26,4 +26,4 @@ is read from `src/data.json` through `data-bind` attributes or the chart code, s
 - `public/touchstone.png`: the Touchstone AI logo used in the nav, footer and favicon, copied from the Touchstone-AI-Lab.github.io repository.
 - `public/og.png`: the social card, a capture of the hero in the dark theme.
 
-The paper is under double-blind review, so the page names no authors and has no paper section; the GitHub links point to https://github.com/Touchstone-AI-Lab/game-swe.
+The paper is at https://arxiv.org/abs/2611.39516; the hero, the footer and the results note link to it. The page names no authors and has no paper section; the GitHub links point to https://github.com/Touchstone-AI-Lab/game-swe.
