@@ -11,6 +11,7 @@
 <p>智能体为真实游戏修复和编写 mod，由运行中的游戏来判定结果。</p>
 
 <p>
+  <a href="https://arxiv.org/abs/2611.39516"><img alt="arXiv:2611.39516" src="https://img.shields.io/badge/arXiv-2611.39516-b31b1b.svg"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
   <img alt="Python 3.12" src="https://img.shields.io/badge/python-3.12-3776AB.svg?logo=python&amp;logoColor=white">
   <img alt="Version 0.6.0" src="https://img.shields.io/badge/version-0.6.0-informational.svg">
@@ -20,6 +21,7 @@
 </p>
 
 <p>
+  <a href="https://arxiv.org/abs/2611.39516">论文</a> ·
   <a href="https://touchstone-ai-lab.github.io/bench/game-swe/">项目主页</a> ·
   <a href="docs/index.md">文档</a> ·
   <a href="docs/games/README.md">支持的游戏</a> ·
@@ -77,7 +79,7 @@ GameSWE 是一个面向编程智能体的游戏工程基准。每道题要求智
   </tr>
 </table>
 
-<sub>插图取自 GameSWE 论文配图。游戏美术版权归各发行商所有。</sub>
+<sub>插图取自 <a href="https://arxiv.org/abs/2611.39516">GameSWE 论文</a>配图。游戏美术版权归各发行商所有。</sub>
 
 ## 工作流程
 

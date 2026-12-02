@@ -11,6 +11,7 @@
 <p>Agents repair and build mods for real games, and the running game grades the result.</p>
 
 <p>
+  <a href="https://arxiv.org/abs/2611.39516"><img alt="arXiv:2611.39516" src="https://img.shields.io/badge/arXiv-2611.39516-b31b1b.svg"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
   <img alt="Python 3.12" src="https://img.shields.io/badge/python-3.12-3776AB.svg?logo=python&amp;logoColor=white">
   <img alt="Version 0.6.0" src="https://img.shields.io/badge/version-0.6.0-informational.svg">
@@ -20,6 +21,7 @@
 </p>
 
 <p>
+  <a href="https://arxiv.org/abs/2611.39516">Paper</a> ·
   <a href="https://touchstone-ai-lab.github.io/bench/game-swe/">Project page</a> ·
   <a href="docs/index.md">Documentation</a> ·
   <a href="docs/games/README.md">Supported games</a> ·
@@ -91,7 +93,7 @@ their submissions. Every game is an independent plugin.
   </tr>
 </table>
 
-<sub>Illustrations from the GameSWE paper's figures. Game artwork belongs to its publishers.</sub>
+<sub>Illustrations from the figures of the <a href="https://arxiv.org/abs/2611.39516">GameSWE paper</a>. Game artwork belongs to its publishers.</sub>
 
 ## How it works
 
