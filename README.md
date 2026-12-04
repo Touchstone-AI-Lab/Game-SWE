@@ -4,7 +4,7 @@
   <img src="docs/assets/readme/touchstone.png" alt="Touchstone AI" width="80" height="80">
 </a>
 
-<h1>GameSWE</h1>
+<h1>Game-SWE</h1>
 
 <p><strong>Evaluating coding agents in live game runtimes.</strong></p>
 
@@ -38,7 +38,7 @@
 
 ## Overview
 
-GameSWE is a benchmark for coding agents on real game-engineering work. Each task
+Game-SWE is a benchmark for coding agents on real game-engineering work. Each task
 asks an agent to repair an existing mod, plugin or script, or to build a new one,
 for one of twelve games. The submission is then built, loaded and exercised inside
 the pinned game or its official dedicated server wherever the task allows.
@@ -93,7 +93,7 @@ their submissions. Every game is an independent plugin.
   </tr>
 </table>
 
-<sub>Illustrations from the figures of the <a href="https://arxiv.org/abs/2611.39516">GameSWE paper</a>. Game artwork belongs to its publishers.</sub>
+<sub>Illustrations from the figures of the <a href="https://arxiv.org/abs/2611.39516">Game-SWE paper</a>. Game artwork belongs to its publishers.</sub>
 
 ## How it works
 
@@ -221,7 +221,7 @@ Every page is listed in the [documentation index](docs/index.md).
 
 ## Project status
 
-GameSWE is at version 0.6.0. Four game integrations are Experimental and eight are In
+Game-SWE is at version 0.6.0. Four game integrations are Experimental and eight are In
 Development, so task contracts and scoring may still change before an integration
 is promoted to Stable. No game files are part of this repository: licensed games and
 servers are prepared locally.
@@ -249,7 +249,7 @@ for an overview of the benchmark.
 
 ## License
 
-GameSWE is released under the [MIT License](LICENSE). Third-party mod sources
+Game-SWE is released under the [MIT License](LICENSE). Third-party mod sources
 vendored under `benchmarks/` keep their upstream licenses, as recorded in each
 vendored tree and its task's provenance notes. The repository contains no game
 files; game names, artwork and screenshots belong to their respective owners.

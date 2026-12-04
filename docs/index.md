@@ -1,4 +1,4 @@
-# GameSWE documentation
+# Game-SWE documentation
 
 - [Running the Hub](usage.md)
 - [Supported games](games/README.md)

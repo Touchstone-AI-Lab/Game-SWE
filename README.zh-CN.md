@@ -4,7 +4,7 @@
   <img src="docs/assets/readme/touchstone.png" alt="Touchstone AI" width="80" height="80">
 </a>
 
-<h1>GameSWE</h1>
+<h1>Game-SWE</h1>
 
 <p><strong>在真实运行的游戏中评测编程智能体。</strong></p>
 
@@ -38,7 +38,7 @@
 
 ## 简介
 
-GameSWE 是一个面向编程智能体的游戏工程基准。每道题要求智能体为十二款游戏之一修复已有的 mod、插件或脚本，或者从头编写一个新的。提交的代码会在固定版本的游戏或其官方专用服务器中构建、加载并运行检验（在任务允许的范围内）。
+Game-SWE 是一个面向编程智能体的游戏工程基准。每道题要求智能体为十二款游戏之一修复已有的 mod、插件或脚本，或者从头编写一个新的。提交的代码会在固定版本的游戏或其官方专用服务器中构建、加载并运行检验（在任务允许的范围内）。
 
 基准运行在 **Rhenium** 之上。它是一个与具体游戏无关的 Hub，负责发现题包、准备正版运行时、在隔离的答题目录中运行智能体并为提交评分。每个游戏都是一个独立插件。
 
@@ -79,7 +79,7 @@ GameSWE 是一个面向编程智能体的游戏工程基准。每道题要求智
   </tr>
 </table>
 
-<sub>插图取自 <a href="https://arxiv.org/abs/2611.39516">GameSWE 论文</a>配图。游戏美术版权归各发行商所有。</sub>
+<sub>插图取自 <a href="https://arxiv.org/abs/2611.39516">Game-SWE 论文</a>配图。游戏美术版权归各发行商所有。</sub>
 
 ## 工作流程
 
@@ -195,7 +195,7 @@ docs/           文档；docs/games/ 下每个游戏一页
 
 ## 项目状态
 
-GameSWE 当前版本为 0.6.0。四个游戏集成处于 Experimental，八个处于 In Development，在晋升为 Stable 之前，题目契约和评分方式仍可能调整。仓库不包含任何游戏文件：正版游戏和服务器需要在本地准备。
+Game-SWE 当前版本为 0.6.0。四个游戏集成处于 Experimental，八个处于 In Development，在晋升为 Stable 之前，题目契约和评分方式仍可能调整。仓库不包含任何游戏文件：正版游戏和服务器需要在本地准备。
 
 基准在开发阶段曾使用 GameCodeBench 这一名称，任务元数据和验证器标识符中仍保留该名称。
 
@@ -213,4 +213,4 @@ check    # ruff、mypy、pytest、web lint/test/build、shellcheck、git diff --
 
 ## 许可证
 
-GameSWE 以 [MIT 许可证](LICENSE)发布。`benchmarks/` 下引入的第三方 mod 源码保留各自的上游许可证，记录在对应的源码目录和题目来源说明中。仓库不包含任何游戏文件；游戏名称、美术和截图归各自所有者。
+Game-SWE 以 [MIT 许可证](LICENSE)发布。`benchmarks/` 下引入的第三方 mod 源码保留各自的上游许可证，记录在对应的源码目录和题目来源说明中。仓库不包含任何游戏文件；游戏名称、美术和截图归各自所有者。
